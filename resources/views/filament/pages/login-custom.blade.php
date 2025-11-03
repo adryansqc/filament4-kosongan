@@ -6,17 +6,17 @@
 
          .fi-simple-layout {
              background: linear-gradient(-45deg,
-                     #c7d2fe,
+                     /* #c7d2fe, */
                      /* biru muda pastel */
-                     #d8b4fe,
+                     /* #d8b4fe, */
                      /* ungu muda pastel */
-                     #fbcfe8,
+                     /* #fbcfe8, */
                      /* pink muda pastel */
                      #fde68a,
                      /* kuning pastel */
-                     #bbf7d0,
+                     /* #bbf7d0, */
                      /* hijau pastel */
-                     #bae6fd
+                     /* #bae6fd */
                      /* biru laut pastel */
                  );
              background-size: 400% 400%;
